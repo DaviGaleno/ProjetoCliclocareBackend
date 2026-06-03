@@ -13,4 +13,10 @@ public interface RegistroSintomaRepository
     findTop20ByUsuarioOrderByIdDesc(
             Usuario usuario
     );
+
+    List<RegistroSintoma>
+    findByUsuario(
+            Usuario usuario
+    );
+
 }
